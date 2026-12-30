@@ -1,0 +1,12 @@
+.git
+.gitignore
+.idea
+**/.idea
+**/target
+**/.env
+**/.venv
+**/venv
+**/__pycache__
+**/*.iml
+**/*.log
+**/.mvn/wrapper/maven-wrapper.jar
