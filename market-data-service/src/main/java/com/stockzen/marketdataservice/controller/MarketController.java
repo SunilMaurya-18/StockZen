@@ -31,21 +31,19 @@ public class MarketController {
         );
     }
 
+    @GetMapping("/stocks/list")
+    public ResponseEntity<List<Stock>> getStockList() {
+        return ResponseEntity.ok(marketDataService.getAllStocks());
+    }
+
     /**
      * Get Current price for specific stock.
      */
-
     @GetMapping("/stocks/{symbol}")
     public ResponseEntity<StockPrice> getStockPrice(
             @PathVariable String symbol
     ) {
         return ResponseEntity.ok(marketDataService.getPrice(symbol.toUpperCase()));
-    }
-
-
-    @GetMapping("/stocks/list")
-    public ResponseEntity<List<Stock>>getStockList(){
-        return ResponseEntity.ok(marketDataService.getAllStocks());
     }
 
 
